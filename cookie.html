@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Nitrome — kısa oyunlarda dengeli mekanikler ve akıcı deneyim</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="icon" type="image/png" href="./images/main-logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=Boldonse&family=Coiny&family=Hanalei+Fill&family=Heebo:wght@100..900&family=Holtwood+One+SC&family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Itim&family=Jacques+Francois+Shadow&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Kavoon&family=Kumar+One&family=Kumbh+Sans:wght@100..900&family=Laila:wght@300;400;500;600;700&family=Lalezar&family=Limelight&family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Merienda:wght@300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oxygen:wght@300;400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rancho&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+  </style>
+</head>
+<body>
+<div class="wrapper">
+
+  <header class="site-header">
+    <div class="site-header__inner">
+
+      <a href="index.html" class="brand">
+        <span class="brand__title">Nitrome</span>
+        <span class="brand__subtitle">Bağımsız Mobil Oyun Stüdyosu</span>
+      </a>
+
+      <nav class="nav">
+        <a href="games.html" class="nav__link">Oyunlar</a>
+        <a href="about.html" class="nav__link">Stüdyo</a>
+        <a href="FAQ.html" class="nav__link">SSS</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="header-cta">İletişim</a>
+
+        <button class="burger" aria-label="Menüyü Aç">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+  <div class="mobile-menu">
+    <div class="mobile-menu__inner">
+
+      <nav class="mobile-menu__nav">
+        <a href="games.html" class="mobile-menu__link">Oyunlar</a>
+        <a href="about.html" class="mobile-menu__link">Stüdyo</a>
+        <a href="FAQ.html" class="mobile-menu__link">SSS</a>
+      </nav>
+
+      <a href="contact.html" class="mobile-menu__cta">Bizimle İletişime Geç</a>
+
+    </div>
+  </div>
+
+  <main>
+    <div class="policy">
+      <div class="policy__container">
+
+        <header class="policy__header">
+          <span class="policy__badge">Yasal belge</span>
+          <h1 class="policy__title">Çerez Politikası</h1>
+          <p class="policy__updated">Son güncelleme: 30.10.2025</p>
+        </header>
+
+        <div class="policy__content">
+
+          <h2>1. Çerezler nedir?</h2>
+          <p>
+            Çerezler, bir web sitesini ziyaret ettiğinizde bilgisayar, telefon veya tablet
+            gibi cihazlarınıza kaydedilen küçük veri dosyalarıdır. Bu dosyalar, tarayıcının
+            tanınmasını, belirli ayarların hatırlanmasını ve ziyaret deneyiminin
+            iyileştirilmesini sağlar.
+          </p>
+          <p>
+            Benzer işlevler localStorage, sessionStorage veya piksel etiketleri gibi
+            teknolojiler aracılığıyla da yerine getirilebilir.
+          </p>
+          <p>
+            Nitrome olarak çerezleri, sitenin düzgün çalışmasını sağlamak ve
+            yalnızca açık rızanız doğrultusunda temel analizler yapmak veya oyun
+            önerilerini uyarlamak amacıyla kullanıyoruz.
+          </p>
+
+          <h2>2. Kullandığımız çerez kategorileri</h2>
+          <p>
+            Üç ana çerez kategorisi bulunmaktadır. Zorunlu çerezler her zaman aktiftir.
+            Diğer çerez türleri ise yalnızca çerez ayarları üzerinden onay vermeniz
+            durumunda devreye alınır.
+          </p>
+
+          <h3>Zorunlu çerezler</h3>
+          <p>
+            Sitenin temel işlevlerini ve güvenliğini sağlar. Örneğin; çerez tercihlerini
+            hatırlama, yük dengeleme ve anti-spam (honeypot) mekanizmaları bu kapsamdadır.
+          </p>
+
+          <h3>Analitik çerezler (onayla)</h3>
+          <p>
+            Site trafiği ve kullanıcı etkileşimleri hakkında toplu ve anonim veriler sunar.
+            Bu veriler, içeriklerin, performansın ve kullanılabilirliğin geliştirilmesine
+            yardımcı olur.
+          </p>
+          <p>
+            Bu çerezler kişisel profilleme veya otomatik karar alma amacıyla kullanılmaz.
+          </p>
+
+          <h3>Pazarlama ve öneri çerezleri (onayla)</h3>
+          <p>
+            Oyun önerilerinin gösterilmesini ve kampanya ya da önerilen içeriklerin
+            etkinliğinin ölçülmesini kolaylaştırır.
+          </p>
+
+          <h2>3. Örnek çerez listesi</h2>
+          <p>
+            Aşağıdaki liste örnek niteliğindedir. Aktif entegrasyonlara bağlı olarak
+            kullanılan çerez adları ve saklama süreleri değişebilir.
+          </p>
+
+          <ul>
+            <li>
+              <strong>Zorunlu (ie_cc)</strong> – Çerez tercihlerini hatırlama,
+              saklama süresi: 12 ay, sağlayıcı: Nitrome.com
+            </li>
+            <li>
+              <strong>Analitik (ga_*)</strong> – Trafik ve etkileşimlerin toplu ölçümü,
+              saklama süresi: 3–14 ay (yapılandırmaya bağlı),
+              sağlayıcı: Google veya başka bir analitik hizmet
+            </li>
+            <li>
+              <strong>Pazarlama (rec_*)</strong> – İçerik önerileri ve etkinlik ölçümü,
+              saklama süresi: 6 aya kadar,
+              sağlayıcı: Nitrome.com veya iş ortağı
+            </li>
+          </ul>
+
+          <p>
+            Çerez modülünde yaptığınız tercihler her zaman geçerlidir ve sistem tarafından
+            eksiksiz şekilde uygulanır.
+          </p>
+
+          <h2>4. Onay ve ayarların yönetimi</h2>
+          <p>
+            Çerez tercihlerinizi dilediğiniz zaman değiştirebilirsiniz. Sayfanın sol alt
+            köşesinde yer alan “Çerezler” butonunu kullanabilir veya ilk ziyaretinizde
+            görüntülenen banner üzerinden seçim yapabilirsiniz.
+          </p>
+          <p>
+            Onay verilmesi ilgili çerez kategorilerini etkinleştirir; reddedilmesi halinde
+            yalnızca zorunlu çerezler kullanılmaya devam eder.
+          </p>
+          <p>
+            Ayarlar yerel olarak saklanır ve yapılan değişiklikler anında geçerli olur.
+            Kişisel verilerin işlenmesine ilişkin ayrıntılar Gizlilik Politikası’nda
+            açıklanmıştır.
+          </p>
+
+          <h2>5. Tarayıcı üzerinden kontrol</h2>
+          <p>
+            Çoğu internet tarayıcısı, gizlilik veya güvenlik ayarları aracılığıyla
+            çerezlerin engellenmesine veya silinmesine izin verir.
+          </p>
+          <p>
+            Tüm çerezlerin engellenmesi, sitenin bazı bölümlerinin veya işlevlerinin
+            düzgün çalışmamasına neden olabilir.
+          </p>
+
+          <h2>6. Saklama süreleri</h2>
+          <ul>
+            <li>Oturum çerezleri – tarayıcı kapatıldığında silinir,</li>
+            <li>Kalıcı çerezler – belirtilen süre boyunca veya siz silene kadar saklanır,</li>
+            <li>Onay tercihleri – varsayılan olarak 12 ay boyunca tutulur.</li>
+          </ul>
+
+          <h2>7. Üçüncü taraflar</h2>
+          <p>
+            Analitik veya öneri araçları gibi üçüncü taraf hizmetler kullanıldığında,
+            bu sağlayıcılar kendi çerezlerini yalnızca sizin onayınız doğrultusunda
+            yerleştirebilir.
+          </p>
+          <p>
+            Kapsam ve hukuki dayanaklara ilişkin ayrıntılar Gizlilik Politikası’nda yer alır.
+          </p>
+
+          <h2>8. Politika değişiklikleri</h2>
+          <p>
+            Bu Çerez Politikası, sitenin geliştirilmesi veya kullanılan teknolojilerdeki
+            değişiklikler nedeniyle güncellenebilir.
+          </p>
+          <p>
+            Güncel sürüm, yürürlük tarihiyle birlikte her zaman bu sayfada yayımlanır.
+          </p>
+
+          <h2>9. İletişim</h2>
+          <p>
+            Çerezler ve gizlilikle ilgili tüm sorularınızı şu e-posta adresine
+            iletebilirsiniz: heroes@Nitrome.com
+          </p>
+
+          <p class="policy__footer-note">
+            Bu belge 30.10.2025 tarihinden itibaren geçerlidir.
+          </p>
+
+        </div>
+
+      </div>
+    </div>
+    <section class="cta">
+      <div class="cta__inner">
+
+        <div class="cta__box">
+
+          <div class="cta__content">
+            <span class="cta__badge">Nitrome</span>
+
+            <h2 class="cta__title">
+              Kısa Oyunlar.<br>
+              Net Sistemler.<br>
+              Gerçek Eğlence.
+            </h2>
+
+            <p class="cta__text">
+              Oyunlarımız, günün herhangi bir anında birkaç dakikalık
+              molaları anlamlı bir deneyime dönüştürmek için tasarlanır.
+              Hızlı öğren, ritmi yakala ve ustalaş.
+            </p>
+          </div>
+
+          <div class="cta__actions">
+            <a href="games.html" class="cta__btn cta__btn--primary">
+              Oyunları Gör
+            </a>
+            <a href="contact.html" class="cta__btn cta__btn--ghost">
+              İletişime Geç
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer__inner">
+
+      <div class="footer__box">
+
+        <div class="footer__brand">
+          <div class="footer__logo">Nitrome</div>
+
+          <p class="footer__desc">
+            Nitrome, kısa seanslara uygun, mekanik odaklı mobil ve arcade
+            oyunlar geliştiren bağımsız bir oyun stüdyosudur.
+            Oyunlarımız sade, net ve ustalaşmayı teşvik eden yapılar üzerine kuruludur.
+          </p>
+
+          <a class="footer__mail" href="mailto:contact@nitrome.com">
+            contact@nitrome.com
+          </a>
+        </div>
+
+        <nav class="footer__nav">
+
+          <div class="footer__group">
+            <span class="footer__title">Sayfalar</span>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="games.html">Oyunlar</a>
+            <a href="about.html">Stüdyo</a>
+            <a href="FAQ.html">SSS</a>
+          </div>
+
+          <div class="footer__group">
+            <span class="footer__title">İletişim</span>
+            <a href="contact.html">Bize Ulaşın</a>
+            <a href="contact.html">Geri Bildirim</a>
+            <a href="contact.html">İş Birliği</a>
+          </div>
+
+          <div class="footer__group">
+            <span class="footer__title">Yasal</span>
+            <a href="privacy.html">Gizlilik Politikası</a>
+            <a href="terms.html">Kullanım Şartları</a>
+            <a href="cookie.html">Çerez Politikası</a>
+          </div>
+
+        </nav>
+
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2025 Nitrome. Tüm hakları saklıdır.</span>
+        <a href="#hero" class="footer__top">Yukarı Dön</a>
+      </div>
+
+    </div>
+  </footer>
+
+</div>
+
+<div class="cookie" id="cookieBanner">
+
+  <div class="cookie__inner">
+
+    <div class="cookie__info">
+      <span class="cookie__badge">Çerezler</span>
+
+      <p class="cookie__text">
+        Deneyimi geliştirmek için çerezler kullanıyoruz.
+        Detaylı bilgi için
+        <a href="cookie.html">Çerez Politikası</a>
+        sayfamızı inceleyebilirsiniz.
+      </p>
+    </div>
+
+    <div class="cookie__actions">
+      <button class="cookie__btn cookie__btn--ghost" data-cookie-decline>
+        Reddet
+      </button>
+      <button class="cookie__btn cookie__btn--primary" data-cookie-accept>
+        Kabul Et
+      </button>
+    </div>
+
+  </div>
+
+</div>
+
+
+<script src="main.js"></script>
+
+</body>
+</html>

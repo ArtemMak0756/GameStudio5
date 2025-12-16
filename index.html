@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+  <title>Nitrome — kısa oyunlarda dengeli mekanikler ve akıcı deneyim</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="icon" type="image/png" href="./images/main-logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=Boldonse&family=Coiny&family=Hanalei+Fill&family=Heebo:wght@100..900&family=Holtwood+One+SC&family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Itim&family=Jacques+Francois+Shadow&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Kavoon&family=Kumar+One&family=Kumbh+Sans:wght@100..900&family=Laila:wght@300;400;500;600;700&family=Lalezar&family=Limelight&family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Merienda:wght@300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oxygen:wght@300;400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rancho&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+  </style>
+</head>
+<body>
+<div class="wrapper">
+
+  <header class="site-header">
+    <div class="site-header__inner">
+
+      <a href="index.html" class="brand">
+        <span class="brand__title">Nitrome</span>
+        <span class="brand__subtitle">Bağımsız Mobil Oyun Stüdyosu</span>
+      </a>
+
+      <nav class="nav">
+        <a href="games.html" class="nav__link">Oyunlar</a>
+        <a href="about.html" class="nav__link">Stüdyo</a>
+        <a href="FAQ.html" class="nav__link">SSS</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="header-cta">İletişim</a>
+
+        <button class="burger" aria-label="Menüyü Aç">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+  <div class="mobile-menu">
+    <div class="mobile-menu__inner">
+
+      <nav class="mobile-menu__nav">
+        <a href="games.html" class="mobile-menu__link">Oyunlar</a>
+        <a href="about.html" class="mobile-menu__link">Stüdyo</a>
+        <a href="FAQ.html" class="mobile-menu__link">SSS</a>
+      </nav>
+
+      <a href="contact.html" class="mobile-menu__cta">Bizimle İletişime Geç</a>
+
+    </div>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="hero__wrapper">
+
+        <div class="hero__intro">
+          <span class="hero__label">Nitrome</span>
+          <span class="hero__hint">Bağımsız Mobil Oyun Stüdyosu</span>
+        </div>
+
+        <div class="hero__layout">
+          <div class="hero__aside">
+            <div class="hero__metrics">
+              <div class="hero__metric">
+                <span class="hero__metric-value" data-count="6">0</span>
+                <span class="hero__metric-label">Oyun</span>
+              </div>
+
+              <div class="hero__metric">
+                <span class="hero__metric-value" data-count="1000000" data-suffix="+">0</span>
+                <span class="hero__metric-label">İndirme</span>
+              </div>
+
+              <div class="hero__metric">
+                <span class="hero__metric-value" data-text="Global"></span>
+                <span class="hero__metric-label">Oyuncular</span>
+              </div>
+            </div>
+            <div class="hero__art">
+              <div class="hero__glow hero__glow--blue"></div>
+              <div class="hero__glow hero__glow--violet"></div>
+              <img src="./images/hero-logo.png" alt="">
+            </div>
+          </div>
+          <div class="hero__content">
+            <h1 class="hero__headline">
+              Kısa Oyunlar.<br>
+              Yüksek Odak.<br>
+              Güçlü Etki.
+            </h1>
+
+            <p class="hero__text">
+              Nitrome olarak mobil oyunları sade ama derin mekanikler etrafında
+              tasarlıyoruz. Her oyun, birkaç dakikalık seanslarda maksimum etkileşim
+              ve akıcı bir tempo sunmak için şekillenir.
+            </p>
+
+            <div class="hero__actions">
+              <a href="games.html" class="hero__button hero__button--main">Oyunları Keşfet</a>
+              <a href="about.html" class="hero__button hero__button--alt">Stüdyoyu Tanı</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <section class="concept">
+      <div class="concept__inner">
+
+        <header class="concept__hero">
+          <span class="concept__eyebrow">Nitrome Yaklaşımı</span>
+
+          <h2 class="concept__title">
+            Oyunları Uzatmıyoruz.<br>
+            Kararları Netleştiriyoruz.
+          </h2>
+
+          <p class="concept__desc">
+            Nitrome, mobil oyunları dikkat süresine göre tasarlar.
+            Hedefimiz uzun oturumlar değil, güçlü ve tekrarlanabilir
+            kısa deneyimler yaratmaktır.
+          </p>
+        </header>
+
+        <div class="concept__flow">
+
+          <div class="concept__node">
+            <div class="concept__node-dot"></div>
+            <h3 class="concept__node-title">Anında Anlaşılır Mekanik</h3>
+            <p class="concept__node-text">
+              Oyuncu, ilk etkileşimde ne yapması gerektiğini sezgisel olarak kavrar.
+              Öğreticiye ihtiyaç duyulmaz.
+            </p>
+          </div>
+
+          <div class="concept__node">
+            <div class="concept__node-dot"></div>
+            <h3 class="concept__node-title">Karar Odaklı Tempo</h3>
+            <p class="concept__node-text">
+              Zorluk zamanla artar, ancak tempo oyuncunun kararlarıyla şekillenir.
+              Kontrol hiçbir zaman kaybolmaz.
+            </p>
+          </div>
+
+          <div class="concept__node">
+            <div class="concept__node-dot"></div>
+            <h3 class="concept__node-title">Tekrar Oynama Döngüsü</h3>
+            <p class="concept__node-text">
+              Kısa seanslar, daha iyi sonuçlar elde etme isteği yaratır.
+              Her deneme bir öncekinin devamıdır.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="concept__signals">
+
+          <div class="concept__signal">
+            <span class="concept__signal-value">90s</span>
+            <span class="concept__signal-label">Odaklanma Süresi</span>
+          </div>
+
+          <div class="concept__signal">
+            <span class="concept__signal-value">3</span>
+            <span class="concept__signal-label">Temel Motivasyon Katmanı</span>
+          </div>
+
+          <div class="concept__signal">
+            <span class="concept__signal-value">∞</span>
+            <span class="concept__signal-label">Tekrar Potansiyeli</span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+    <section class="showcase">
+      <div class="showcase__inner">
+
+        <header class="showcase__intro">
+          <span class="showcase__tag">Nitrome Tasarım Gücü</span>
+          <h2 class="showcase__headline">
+            Kısa Oyunlarda<br>
+            Neden Öne Çıkıyoruz
+          </h2>
+          <p class="showcase__text">
+            Nitrome, kısa seanslı oyunları hız değil kalite ve tekrar isteği
+            yaratmak için tasarlar.
+          </p>
+        </header>
+
+        <div class="showcase__system">
+
+          <aside class="showcase__rail">
+            <button class="showcase__rail-item is-active" data-target="flow">Akış</button>
+            <button class="showcase__rail-item" data-target="feedback">Geri Bildirim</button>
+            <button class="showcase__rail-item" data-target="replay">Tekrar</button>
+          </aside>
+
+          <div class="showcase__focus">
+
+            <article class="showcase__panel is-active" data-panel="flow">
+              <div class="showcase__panel-content">
+                <h3 class="showcase__panel-title">Ritim ve Akış Kontrolü</h3>
+                <p class="showcase__panel-desc">
+                  İlk saniyelerde yönlendiren, ilerledikçe yoğunlaşan yapı
+                  oyuncunun kısa sürede flow durumuna girmesini sağlar.
+                </p>
+
+                <div class="showcase__points">
+                  <span>Net başlangıç</span>
+                  <span>Kademeli tempo</span>
+                  <span>Kısa döngüler</span>
+                </div>
+              </div>
+
+              <div class="showcase__panel-media">
+                <img src="images/showcase1.png" alt="">
+              </div>
+            </article>
+
+            <article class="showcase__panel" data-panel="feedback">
+              <div class="showcase__panel-content">
+                <h3 class="showcase__panel-title">Net Geri Bildirim</h3>
+                <p class="showcase__panel-desc">
+                  Yapılan her hamle anında hissedilir.
+                  Görsel ve mekanik feedback oyuncunun kontrolünü güçlendirir.
+                </p>
+
+                <div class="showcase__points">
+                  <span>Anında tepki</span>
+                  <span>Görsel sinyal</span>
+                  <span>Davranış yönlendirme</span>
+                </div>
+              </div>
+
+              <div class="showcase__panel-media">
+                <img src="images/showcase2.png" alt="">
+              </div>
+            </article>
+
+            <article class="showcase__panel" data-panel="replay">
+              <div class="showcase__panel-content">
+                <h3 class="showcase__panel-title">Tekrar Oynanabilirlik</h3>
+                <p class="showcase__panel-desc">
+                  Basit başlayan ama ustalaşmayı teşvik eden sistemler
+                  oyuncuda sürekli geri dönme isteği yaratır.
+                </p>
+
+                <div class="showcase__points">
+                  <span>Skor takibi</span>
+                  <span>Kısa seans</span>
+                  <span>Yüksek replay</span>
+                </div>
+              </div>
+
+              <div class="showcase__panel-media">
+                <img src="images/showcase3.png" alt="">
+              </div>
+            </article>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+    <section class="games">
+      <div class="games__inner">
+
+        <header class="games__header">
+          <span class="games__badge">Nitrome Oyunları</span>
+          <h2 class="games__title">
+            Kısa Seanslar İçin<br>
+            Net Oyun Deneyimleri
+          </h2>
+          <p class="games__desc">
+            Nitrome tarafından geliştirilen bu üç oyun, kısa oynanış felsefesini
+            farklı mekanik yaklaşımlarla temsil eder.
+          </p>
+        </header>
+
+        <div class="games__grid">
+
+          <article class="game">
+            <div class="game__media">
+              <img src="images/game1.png" alt="Hop Swap">
+            </div>
+
+            <div class="game__body">
+              <span class="game__genre">Arcade · Reflex</span>
+              <h3 class="game__name">Hop Swap</h3>
+
+              <p class="game__text">
+                Yön değiştirme ve zamanlamaya dayalı bu arcade oyunda
+                her hata ritmi bozar. Kısa seanslar yüksek odak gerektirir.
+              </p>
+
+              <ul class="game__list">
+                <li>Anında öğrenilen kontrol</li>
+                <li>Yüksek tempo</li>
+                <li>Kısa oyun döngüleri</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="game">
+            <div class="game__media">
+              <img src="images/game2.png" alt="Silly Sausage Doggy Dessert">
+            </div>
+
+            <div class="game__body">
+              <span class="game__genre">Puzzle · Physics</span>
+              <h3 class="game__name">Silly Sausage: Doggy Dessert</h3>
+
+              <p class="game__text">
+                Fizik tabanlı bulmacalar ve absürt tasarım diliyle
+                oyuncuyu deneme-yanılma üzerinden düşünmeye teşvik eder.
+              </p>
+
+              <ul class="game__list">
+                <li>Yaratıcı problem çözme</li>
+                <li>Sezgisel etkileşim</li>
+                <li>Rahat tempo</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="game">
+            <div class="game__media">
+              <img src="images/game3.png" alt="Turn Undead 2 Monster Hunter">
+            </div>
+
+            <div class="game__body">
+              <span class="game__genre">Action · Turn-Based</span>
+              <h3 class="game__name">Turn Undead 2</h3>
+
+              <p class="game__text">
+                Her hamlenin sonuç doğurduğu bu oyunda oyuncu,
+                düşmanlarla aynı anda hareket ederek strateji kurar.
+              </p>
+
+              <ul class="game__list">
+                <li>Pozisyon bazlı oynanış</li>
+                <li>Taktiksel kararlar</li>
+                <li>Yüksek ustalık eşiği</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+    <section class="values">
+      <div class="values__inner">
+
+        <header class="values__header">
+          <span class="values__badge">Tasarım Prensipleri</span>
+          <h2 class="values__title">
+            Kısa Oyunlar.<br>
+            Net Sistemler.<br>
+            Kalıcı Etki.
+          </h2>
+          <p class="values__desc">
+            Nitrome’da oyun tasarımı; sezgisel öğrenme, kontrollü tempo
+            ve oyuncunun zamanına saygı üzerine inşa edilir.
+          </p>
+        </header>
+
+        <div class="values__grid">
+
+          <article class="value">
+            <span class="value__index">01</span>
+            <h3 class="value__name">Anında Kavrama</h3>
+            <p class="value__text">
+              Oyuncu, ilk saniyelerde ne yapması gerektiğini sezgisel olarak anlar.
+              Öğreticiye ihtiyaç duyulmaz.
+            </p>
+          </article>
+
+          <article class="value">
+            <span class="value__index">02</span>
+            <h3 class="value__name">Amaçlı Mekanik</h3>
+            <p class="value__text">
+              Her sistem belirli bir amaca hizmet eder.
+              Gereksiz karmaşa yerine sade ve kontrollü yapılar kurulur.
+            </p>
+          </article>
+
+          <article class="value">
+            <span class="value__index">03</span>
+            <h3 class="value__name">Oyuncu Odaklı Evrim</h3>
+            <p class="value__text">
+              Oyuncu davranışları ve geri bildirimler,
+              tasarım sürecinin aktif bir parçasıdır.
+            </p>
+          </article>
+
+          <article class="value">
+            <span class="value__index">04</span>
+            <h3 class="value__name">Sürdürülebilir Tempo</h3>
+            <p class="value__text">
+              Net hedefler ve dengeli zorluk eğrisiyle,
+              uzun vadeli ve sağlıklı bir oyun ritmi sunulur.
+            </p>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+    <section class="faq">
+      <div class="faq__inner">
+
+        <header class="faq__header">
+          <span class="faq__badge">SSS</span>
+          <h2 class="faq__title">
+            Oyunlarımız ve<br>
+            Tasarım Prensiplerimiz
+          </h2>
+          <p class="faq__desc">
+            Nitrome’un oyun yaklaşımı, erişim modeli ve oynanış felsefesi
+            hakkında en sık sorulan sorular.
+          </p>
+        </header>
+
+        <div class="faq__list">
+
+          <article class="faq-item">
+            <button class="faq-item__head">
+          <span class="faq-item__q">
+            Nitrome nasıl bir oyun stüdyosudur?
+          </span>
+              <span class="faq-item__toggle"></span>
+            </button>
+            <div class="faq-item__body">
+              <p>
+                Nitrome, kısa seanslara uygun, mekanik odaklı mobil ve arcade
+                oyunlar geliştiren bağımsız bir oyun stüdyosudur. Oyunlarımız
+                sezgisel öğrenme ve ustalaşma üzerine kuruludur.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-item__head">
+          <span class="faq-item__q">
+            Oyunlar ücretsiz mi?
+          </span>
+              <span class="faq-item__toggle"></span>
+            </button>
+            <div class="faq-item__body">
+              <p>
+                Evet. Oyunlarımız ücretsiz olarak oynanabilir.
+                Bazı projelerde isteğe bağlı reklamlar veya ek içerikler
+                bulunabilir, ancak temel deneyim her zaman ücretsizdir.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-item__head">
+          <span class="faq-item__q">
+            Oynamak için hesap gerekiyor mu?
+          </span>
+              <span class="faq-item__toggle"></span>
+            </button>
+            <div class="faq-item__body">
+              <p>
+                Hayır. Çoğu oyunumuz herhangi bir kayıt gerektirmeden
+                anında oynanabilir.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-item__head">
+          <span class="faq-item__q">
+            Oyun seansları ne kadar sürer?
+          </span>
+              <span class="faq-item__toggle"></span>
+            </button>
+            <div class="faq-item__body">
+              <p>
+                Oyunlarımız birkaç dakikalık kısa seanslar için tasarlanmıştır.
+                Bu sayede hareket halindeyken bile rahatça oynanabilir.
+              </p>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+    <section class="cta">
+      <div class="cta__inner">
+
+        <div class="cta__box">
+
+          <div class="cta__content">
+            <span class="cta__badge">Nitrome</span>
+
+            <h2 class="cta__title">
+              Kısa Oyunlar.<br>
+              Net Sistemler.<br>
+              Gerçek Eğlence.
+            </h2>
+
+            <p class="cta__text">
+              Oyunlarımız, günün herhangi bir anında birkaç dakikalık
+              molaları anlamlı bir deneyime dönüştürmek için tasarlanır.
+              Hızlı öğren, ritmi yakala ve ustalaş.
+            </p>
+          </div>
+
+          <div class="cta__actions">
+            <a href="games.html" class="cta__btn cta__btn--primary">
+              Oyunları Gör
+            </a>
+            <a href="contact.html" class="cta__btn cta__btn--ghost">
+              İletişime Geç
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer__inner">
+
+      <div class="footer__box">
+
+        <div class="footer__brand">
+          <div class="footer__logo">Nitrome</div>
+
+          <p class="footer__desc">
+            Nitrome, kısa seanslara uygun, mekanik odaklı mobil ve arcade
+            oyunlar geliştiren bağımsız bir oyun stüdyosudur.
+            Oyunlarımız sade, net ve ustalaşmayı teşvik eden yapılar üzerine kuruludur.
+          </p>
+
+          <a class="footer__mail" href="mailto:contact@nitrome.com">
+            contact@nitrome.com
+          </a>
+        </div>
+
+        <nav class="footer__nav">
+
+          <div class="footer__group">
+            <span class="footer__title">Sayfalar</span>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="games.html">Oyunlar</a>
+            <a href="about.html">Stüdyo</a>
+            <a href="FAQ.html">SSS</a>
+          </div>
+
+          <div class="footer__group">
+            <span class="footer__title">İletişim</span>
+            <a href="contact.html">Bize Ulaşın</a>
+            <a href="contact.html">Geri Bildirim</a>
+            <a href="contact.html">İş Birliği</a>
+          </div>
+
+          <div class="footer__group">
+            <span class="footer__title">Yasal</span>
+            <a href="privacy.html">Gizlilik Politikası</a>
+            <a href="terms.html">Kullanım Şartları</a>
+            <a href="cookie.html">Çerez Politikası</a>
+          </div>
+
+        </nav>
+
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2025 Nitrome. Tüm hakları saklıdır.</span>
+        <a href="#hero" class="footer__top">Yukarı Dön</a>
+      </div>
+
+    </div>
+  </footer>
+
+</div>
+
+<div class="cookie" id="cookieBanner">
+
+  <div class="cookie__inner">
+
+    <div class="cookie__info">
+      <span class="cookie__badge">Çerezler</span>
+
+      <p class="cookie__text">
+        Deneyimi geliştirmek için çerezler kullanıyoruz.
+        Detaylı bilgi için
+        <a href="cookie.html">Çerez Politikası</a>
+        sayfamızı inceleyebilirsiniz.
+      </p>
+    </div>
+
+    <div class="cookie__actions">
+      <button class="cookie__btn cookie__btn--ghost" data-cookie-decline>
+        Reddet
+      </button>
+      <button class="cookie__btn cookie__btn--primary" data-cookie-accept>
+        Kabul Et
+      </button>
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+
+    const statsBlock = document.querySelector(".hero__metrics");
+    if (!statsBlock) return;
+
+    const values = statsBlock.querySelectorAll(".hero__metric-value");
+    const scrambleChars = "!<>-_\\/[]{}—=+*^?#________";
+    let started = false;
+
+    const animateNumber = (el) => {
+      const target = parseInt(el.dataset.count, 10);
+      const suffix = el.dataset.suffix || "";
+      const duration = 1400;
+      const startTime = performance.now();
+
+      const update = (now) => {
+        const progress = Math.min((now - startTime) / duration, 1);
+        const current = Math.floor(progress * target);
+        el.textContent = current.toLocaleString() + suffix;
+
+        if (progress < 1) requestAnimationFrame(update);
+      };
+
+      requestAnimationFrame(update);
+    };
+
+    const scrambleReveal = (el) => {
+      const finalText = el.dataset.text;
+      let frame = 0;
+      const total = 70;
+
+      const animate = () => {
+        let output = "";
+
+        for (let i = 0; i < finalText.length; i++) {
+          if (i < frame / 10) {
+            output += finalText[i];
+          } else {
+            output += scrambleChars[Math.floor(Math.random() * scrambleChars.length)];
+          }
+        }
+
+        el.textContent = output;
+        frame++;
+
+        if (frame <= total) {
+          requestAnimationFrame(animate);
+        } else {
+          el.textContent = finalText;
+        }
+      };
+
+      animate();
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting && !started) {
+          started = true;
+
+          values.forEach(el => {
+            if (el.dataset.count) animateNumber(el);
+            if (el.dataset.text) scrambleReveal(el);
+          });
+
+          observer.disconnect();
+        }
+      });
+    }, { threshold: 0.4 });
+
+    observer.observe(statsBlock);
+
+  });
+</script>
+
+
+<script src="main.js"></script>
+
+</body>
+</html>

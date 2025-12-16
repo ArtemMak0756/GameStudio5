@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Nitrome — kısa oyunlarda dengeli mekanikler ve akıcı deneyim</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="icon" type="image/png" href="./images/main-logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=Boldonse&family=Coiny&family=Hanalei+Fill&family=Heebo:wght@100..900&family=Holtwood+One+SC&family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Itim&family=Jacques+Francois+Shadow&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Kavoon&family=Kumar+One&family=Kumbh+Sans:wght@100..900&family=Laila:wght@300;400;500;600;700&family=Lalezar&family=Limelight&family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Merienda:wght@300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oxygen:wght@300;400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rancho&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+  </style>
+</head>
+<body>
+<div class="wrapper">
+
+  <header class="site-header">
+    <div class="site-header__inner">
+
+      <a href="index.html" class="brand">
+        <span class="brand__title">Nitrome</span>
+        <span class="brand__subtitle">Bağımsız Mobil Oyun Stüdyosu</span>
+      </a>
+
+      <nav class="nav">
+        <a href="games.html" class="nav__link">Oyunlar</a>
+        <a href="about.html" class="nav__link">Stüdyo</a>
+        <a href="FAQ.html" class="nav__link">SSS</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="header-cta">İletişim</a>
+
+        <button class="burger" aria-label="Menüyü Aç">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+  <div class="mobile-menu">
+    <div class="mobile-menu__inner">
+
+      <nav class="mobile-menu__nav">
+        <a href="games.html" class="mobile-menu__link">Oyunlar</a>
+        <a href="about.html" class="mobile-menu__link">Stüdyo</a>
+        <a href="FAQ.html" class="mobile-menu__link">SSS</a>
+      </nav>
+
+      <a href="contact.html" class="mobile-menu__cta">Bizimle İletişime Geç</a>
+
+    </div>
+  </div>
+
+  <main>
+    <section class="contact">
+      <div class="contact__inner">
+
+        <div class="contact__box">
+
+          <div class="contact__content">
+            <span class="contact__badge">İletişim</span>
+
+            <h2 class="contact__title">
+              Bir fikrin mi var?<br>
+              Ya da sadece yazmak mı istiyorsun?
+            </h2>
+
+            <p class="contact__text">
+              Oyunlarımız, tasarım sistemlerimiz veya olası iş birlikleri
+              hakkında bizimle iletişime geçebilirsin.
+              Kısa, net ve samimi cevaplar veriyoruz.
+            </p>
+
+            <ul class="contact__list">
+              <li>Oyun fikirleri ve mekanik geri bildirimler</li>
+              <li>İş birliği ve yayınlama konuları</li>
+              <li>Genel sorular ve öneriler</li>
+            </ul>
+
+            <span class="contact__note">
+          Genelde 24 saat içinde dönüş yapıyoruz.
+        </span>
+          </div>
+
+          <form class="contact-form">
+
+            <div class="contact-form__row">
+              <div class="contact-form__field">
+                <label>Ad Soyad</label>
+                <input type="text" placeholder="Örn: Ahmet Yılmaz">
+              </div>
+
+              <div class="contact-form__field">
+                <label>E-posta</label>
+                <input type="email" placeholder="örn: adin@mail.com">
+              </div>
+            </div>
+
+            <div class="contact-form__field">
+              <label>Konu</label>
+              <input type="text" placeholder="Ne hakkında yazıyorsun?">
+            </div>
+
+            <div class="contact-form__field">
+              <label>Mesaj</label>
+              <textarea placeholder="Fikrini veya sorunu kısaca anlat."></textarea>
+            </div>
+
+            <button type="submit" class="contact-form__submit">
+              Mesajı Gönder
+            </button>
+
+          </form>
+
+        </div>
+
+      </div>
+    </section>
+    <section class="cta">
+      <div class="cta__inner">
+
+        <div class="cta__box">
+
+          <div class="cta__content">
+            <span class="cta__badge">Nitrome</span>
+
+            <h2 class="cta__title">
+              Kısa Oyunlar.<br>
+              Net Sistemler.<br>
+              Gerçek Eğlence.
+            </h2>
+
+            <p class="cta__text">
+              Oyunlarımız, günün herhangi bir anında birkaç dakikalık
+              molaları anlamlı bir deneyime dönüştürmek için tasarlanır.
+              Hızlı öğren, ritmi yakala ve ustalaş.
+            </p>
+          </div>
+
+          <div class="cta__actions">
+            <a href="games.html" class="cta__btn cta__btn--primary">
+              Oyunları Gör
+            </a>
+            <a href="contact.html" class="cta__btn cta__btn--ghost">
+              İletişime Geç
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer__inner">
+
+      <div class="footer__box">
+
+        <div class="footer__brand">
+          <div class="footer__logo">Nitrome</div>
+
+          <p class="footer__desc">
+            Nitrome, kısa seanslara uygun, mekanik odaklı mobil ve arcade
+            oyunlar geliştiren bağımsız bir oyun stüdyosudur.
+            Oyunlarımız sade, net ve ustalaşmayı teşvik eden yapılar üzerine kuruludur.
+          </p>
+
+          <a class="footer__mail" href="mailto:contact@nitrome.com">
+            contact@nitrome.com
+          </a>
+        </div>
+
+        <nav class="footer__nav">
+
+          <div class="footer__group">
+            <span class="footer__title">Sayfalar</span>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="games.html">Oyunlar</a>
+            <a href="about.html">Stüdyo</a>
+            <a href="FAQ.html">SSS</a>
+          </div>
+
+          <div class="footer__group">
+            <span class="footer__title">İletişim</span>
+            <a href="contact.html">Bize Ulaşın</a>
+            <a href="contact.html">Geri Bildirim</a>
+            <a href="contact.html">İş Birliği</a>
+          </div>
+
+          <div class="footer__group">
+            <span class="footer__title">Yasal</span>
+            <a href="privacy.html">Gizlilik Politikası</a>
+            <a href="terms.html">Kullanım Şartları</a>
+            <a href="cookie.html">Çerez Politikası</a>
+          </div>
+
+        </nav>
+
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2025 Nitrome. Tüm hakları saklıdır.</span>
+        <a href="#hero" class="footer__top">Yukarı Dön</a>
+      </div>
+
+    </div>
+  </footer>
+
+</div>
+
+<div class="cookie" id="cookieBanner">
+
+  <div class="cookie__inner">
+
+    <div class="cookie__info">
+      <span class="cookie__badge">Çerezler</span>
+
+      <p class="cookie__text">
+        Deneyimi geliştirmek için çerezler kullanıyoruz.
+        Detaylı bilgi için
+        <a href="cookie.html">Çerez Politikası</a>
+        sayfamızı inceleyebilirsiniz.
+      </p>
+    </div>
+
+    <div class="cookie__actions">
+      <button class="cookie__btn cookie__btn--ghost" data-cookie-decline>
+        Reddet
+      </button>
+      <button class="cookie__btn cookie__btn--primary" data-cookie-accept>
+        Kabul Et
+      </button>
+    </div>
+
+  </div>
+
+</div>
+
+
+<script src="main.js"></script>
+
+</body>
+</html>
